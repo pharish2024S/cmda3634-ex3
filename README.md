@@ -31,8 +31,8 @@
 
 ## Reflection
 
-(your reflection text here)
+This exercise was a deep dive into how we actually see and solve math in code. The biggest takeaway for me was the workflow: moving from Go (where the heavy math happens) to Python (where the pretty pictures happen). Dealing with a restricted server environment on matrix was a bit of a headache, but it taught me how to find workarounds—like hunting for specific Anaconda paths or using virtual environments—when standard tools aren't available.
 
 ## AI use
 
-(your documentation of AI use goes here)
+AI helped me relaise that there wasa missing pip module and helped me write the bash command to run both surface_plot.py and plot.py. It helped me fill in the missing code segments as well whenever I got stuck.
